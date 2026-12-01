@@ -5,6 +5,7 @@ import { QuestionDisplay, SearchDisplay } from "@/components/displays";
 import {
   BLANK_MS,
   NUM_TRIALS,
+  SHOW_DIFFICULTY,
   STAIRCASE_START,
   STIMULUS_MS,
   generateTrial,
@@ -90,8 +91,13 @@ export default function Home() {
   return (
     <main className="relative flex min-h-screen items-center justify-center bg-black text-white">
       {trial && (
-        <div className="absolute top-4 right-4 text-sm text-neutral-400">
-          Trial {trial.trial_number} / {NUM_TRIALS}
+        <div className="absolute top-4 right-4 text-right text-sm text-neutral-400">
+          <div>Trial {trial.trial_number} / {NUM_TRIALS}</div>
+          {SHOW_DIFFICULTY && (
+            <div>
+              Color diff {staircase.color}° · Tilt diff {staircase.orientation}°
+            </div>
+          )}
         </div>
       )}
       {screen}

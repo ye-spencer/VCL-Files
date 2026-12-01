@@ -12,6 +12,7 @@ export const ORIENTATION_OFFSET = [10, 45] as const; // degrees of tilt
 export const STAIRCASE_START = 20;
 export const STAIRCASE_STEP = 2;
 export const STAIRCASE_MIN = 2;
+export const SHOW_DIFFICULTY = true; // proof of concept only; turn off for participants
 
 export type TrialType = "color" | "orientation";
 export type Side = "left" | "right";
